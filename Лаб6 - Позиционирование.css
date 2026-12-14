@@ -1,0 +1,87 @@
+/* Родитель: от него считаются координаты absolute */
+.parent {
+ position: relative;
+ height: 150px;
+ margin-bottom: 20px;
+ border: 1px solid black;
+}
+
+/* Цветной квадрат для примеров */
+.box {
+ width: 50px;
+ height: 50px;
+ background: #ff8888;
+}
+
+/* Относительное: сдвиг от своего обычного места */
+.relative {
+ position: relative;
+ top: 20px;
+ left: 40px;
+}
+
+/* Абсолютное: координаты от края родителя */
+.abs-top { position: absolute; top: 10px; left: 10px; }
+.abs-bottom { position: absolute; bottom: 10px; right: 10px; }
+
+/* Абсолютное без координат: остаётся на своём месте */
+.abs-empty {
+ position: absolute;
+ background: #7e89eb;
+}
+
+/* Абсолютное внутри абсолютного */
+.outer {
+ position: absolute;
+ top: 20px;
+ left: 20px;
+ width: 120px;
+ height: 100px;
+ background: #7e89eb;
+}
+.inner { position: absolute; bottom: 10px; right: 10px; }
+
+/* Центрирование через absolute */
+.center {
+ position: absolute;
+ top: 50%;
+ left: 50%;
+ margin-top: -25px;
+ margin-left: -25px;
+}
+
+/* Отрицательные значения: блок выходит за родителя */
+.negative { position: absolute; top: -20px; left: -20px; }
+
+/* Фиксированное: не двигается при прокрутке */
+.fixed {
+ position: fixed;
+ bottom: 10px;
+ right: 10px;
+ width: 100px;
+ padding: 10px;
+ background: #4dee99;
+}
+
+/* Наложение по оси Z: кто выше z-index, тот сверху */
+.layers { z-index: 0; }
+.layer1 {
+ position: absolute;
+ top: 20px;
+ left: 20px;
+ z-index: 2;
+}
+.layer2 {
+ position: absolute;
+ top: 40px;
+ left: 40px;
+ background: #7e89eb;
+ z-index: 1;
+}
+.layer3 {
+ position: absolute;
+ top: 60px;
+ left: 60px;
+ background: #4dee99;
+ z-index: -1;
+}

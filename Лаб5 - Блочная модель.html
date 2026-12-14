@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+ <head>
+  <meta charset="utf-8">
+  <title>Блочная модель</title>
+  <!-- Подключение файла со стилями -->
+  <link rel="stylesheet" href="Лаб5 - Блочная модель.css">
+ </head>
+ <body>
+
+<!-- Внешний отступ margin: 1, 2, 3 и 4 значения -->
+<div class="box m1">margin: 20px</div>
+<div class="box m2">margin: 10px 40px</div>
+<div class="box m3">margin: 10px 40px 30px</div>
+<div class="box m4">margin: 10px 20px 30px 40px</div>
+<div class="box m-top">margin-top: 30px</div>
+
+<!-- Внутренний отступ padding -->
+<div class="box p1">padding: 20px</div>
+<div class="box p4">padding: 10px 20px 30px 40px</div>
+<div class="box p-left">padding-left: 50px</div>
+
+<!-- Расширение элемента за счёт padding и border -->
+<div class="grow">Ширина 200 + 40 + 20 = 260px</div>
+
+<!-- Отмена расширения через box-sizing -->
+<div class="no-grow">Ширина ровно 200px</div>
+
+<!-- Блочные, строчные и строчно-блочные элементы -->
+<div class="block">блок</div>
+<div class="block">блок</div>
+<span class="inline">строчный</span>
+<span class="inline">строчный</span>
+<br>
+<span class="inline-block">строчно-блочный</span>
+<span class="inline-block">строчно-блочный</span>
+
+<!-- Свойство display меняет тип элемента -->
+<span class="as-block">span стал блоком</span>
+<div class="hidden">Этот блок скрыт</div>
+
+<!-- Выравнивание блока через margin auto -->
+<div class="center-block">Блок по центру</div>
+<div class="right-block">Блок справа</div>
+
+<!-- Выравнивание строчных элементов через text-align -->
+<div class="parent center">
+ <span class="child">1</span>
+ <span class="child">2</span>
+</div>
+<div class="parent right">
+ <span class="child">1</span>
+ <span class="child">2</span>
+</div>
+
+<!-- Флекс: элементы встают в ряд -->
+<div class="flex">
+ <div class="item">1</div>
+ <div class="item">2</div>
+ <div class="item">3</div>
+</div>
+
+<!-- Выравнивание флекс элементов: justify-content -->
+<div class="flex jc-center">
+ <div class="item">1</div>
+ <div class="item">2</div>
+</div>
+<div class="flex jc-end">
+ <div class="item">1</div>
+ <div class="item">2</div>
+</div>
+<div class="flex jc-between">
+ <div class="item">1</div>
+ <div class="item">2</div>
+ <div class="item">3</div>
+</div>
+<div class="flex jc-around">
+ <div class="item">1</div>
+ <div class="item">2</div>
+ <div class="item">3</div>
+</div>
+
+ </body>
+</html>

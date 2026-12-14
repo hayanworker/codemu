@@ -1,0 +1,68 @@
+/* Общий вид грида и его элементов */
+.grid {
+ display: grid;
+ width: 400px;
+ margin-bottom: 20px;
+ border: 2px solid #696989;
+}
+.item {
+ padding: 10px;
+ border: 1px solid #696989;
+ background: #e0e0f0;
+}
+
+/* Столбцы заданной ширины */
+.columns { grid-template-columns: 100px 200px 100px; }
+
+/* Единица fr: доли свободного места */
+.fr { grid-template-columns: 1fr 2fr 0.5fr; }
+
+/* Пиксели и проценты вместе с fr */
+.mixed { grid-template-columns: 100px 25% 1fr; }
+
+/* Функция repeat */
+.repeat { grid-template-columns: repeat(4, 1fr); }
+
+/* Значение auto: столбец занимает остаток */
+.auto { grid-template-columns: 100px auto 100px; }
+
+/* auto-fill и minmax: столько столбцов, сколько влезет */
+.fill { grid-template-columns: repeat(auto-fill, minmax(80px, 1fr)); }
+
+/* auto-fit: пустые столбцы убираются, элементы растягиваются */
+.fit { grid-template-columns: repeat(auto-fit, minmax(80px, 1fr)); }
+
+/* Ряды */
+.rows {
+ grid-template-columns: 1fr 1fr;
+ grid-template-rows: 50px 100px;
+}
+
+/* Сокращение grid-template: ряды / столбцы */
+.template { grid-template: 50px 100px / 1fr 2fr; }
+
+/* Объединение столбцов и рядов */
+.span { grid-template-columns: repeat(3, 1fr); }
+.tall { grid-row: 1 / 3; }
+.wide { grid-column: 2 / 4; }
+
+/* Перекрытие столбцов: элемент уходит на ряд ниже */
+.overlap { grid-template-columns: repeat(4, 1fr); }
+.first { grid-column: 1 / 3; }
+.second { grid-column: 2 / 4; }
+.third { grid-column: 3 / 5; }
+
+/* Расстояние между рядами и столбцами */
+.gap {
+ grid-template-columns: repeat(3, 1fr);
+ row-gap: 10px;
+ column-gap: 30px;
+}
+
+/* Практикум: плиточка */
+.tiles {
+ width: 600px;
+ grid-template-columns: repeat(4, 1fr);
+ gap: 10px;
+}
+.tiles .item { height: 80px; }

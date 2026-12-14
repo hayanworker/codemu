@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+ <head>
+  <meta charset="utf-8">
+  <title>Лабораторная 14 - Поиск и узлы</title>
+ </head>
+ <body>
+  <h1>Лабораторная 14 - Поиск и узлы</h1>
+  <p>Страница меняется скриптом, результаты - в консоли браузера (F12).</p>
+
+  <!-- Потомки: список #list -->
+  <ul id="list">
+   <li>text</li>
+   <li>text</li>
+   <li>text</li>
+  </ul>
+
+  <!-- Родители: вложенные элементы с #deep -->
+  <div id="outer">
+   <ul id="inner">
+    <li>text</li>
+    <li id="deep">text</li>
+   </ul>
+  </div>
+
+  <!-- Ближайший родитель: closest -->
+  <header>
+   <div class="www">
+    <p class="www">
+     <span id="elem">span</span>
+    </p>
+   </div>
+  </header>
+
+  <!-- Соседи: список с #mid -->
+  <ul id="sib">
+   <li>text1</li>
+   <li>text2</li>
+   <li id="mid">text3</li>
+   <li>text4</li>
+   <li>text5</li>
+  </ul>
+
+  <!-- Поиск по id -->
+  <div id="box"></div>
+
+  <!-- Поиск по тегу и по классу -->
+  <ol id="tags">
+   <li>one</li>
+   <li>two</li>
+  </ol>
+  <p class="note">note 1</p>
+  <p class="note">note 2</p>
+
+  <!-- Поиск внутри элемента -->
+  <div id="parent">
+   <p class="www">text</p>
+   <p class="www">text</p>
+   <p class="ggg">text</p>
+  </div>
+
+  <!-- Узлы: комментарий, текст и тег (в одну строку) -->
+  <div id="nodes"><!--com-->text<span>tag</span></div>
+
+  <!-- Узлы: перебор циклом -->
+  <div id="mix">txt<b>tag</b><!--com-->txt<b>tag</b><!--com--></div>
+
+  <!-- Подключение файла со скриптом -->
+  <script src="Лаб14 - Поиск и узлы.js"></script>
+ </body>
+</html>

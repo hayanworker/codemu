@@ -1,0 +1,50 @@
+/* Общие стили: флекс-контейнер и его элементы */
+.flex {
+ display: flex;
+ width: 500px;
+ height: 200px;
+ margin: 20px 0;
+ border: 1px solid red;
+}
+.item {
+ width: 60px;
+ height: 40px;
+ border: 1px solid green;
+}
+
+/* Направление главной оси: row, row-reverse, column, column-reverse */
+.row { flex-direction: row; }
+.row-reverse { flex-direction: row-reverse; }
+.column { flex-direction: column; }
+.column-reverse { flex-direction: column-reverse; }
+
+/* Выравнивание по главной оси */
+.end { justify-content: flex-end; }
+.between { justify-content: space-between; }
+
+/* Выравнивание по поперечной оси */
+.bottom { align-items: flex-end; }
+
+/* Центрирование блоков разной высоты */
+.center {
+ justify-content: center;
+ align-items: center;
+}
+.center .item { height: auto; }
+
+/* Растягивание элементов по поперечной оси */
+.stretch { align-items: stretch; }
+.stretch .item { height: auto; }
+
+/* Практика: равные отступы и прижатие к низу */
+.practice {
+ justify-content: space-around;
+ align-items: flex-end;
+}
+
+/* Выравнивание отдельного элемента */
+.self { align-self: flex-end; }
+
+/* Порядок флекс-элементов */
+.first { order: -1; }
+.last { order: 1; }

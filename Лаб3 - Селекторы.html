@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+ <head>
+  <meta charset="utf-8">
+  <title>Селекторы</title>
+  <!-- Подключение файла со стилями -->
+  <link rel="stylesheet" href="Лаб3 - Селекторы.css">
+ </head>
+ <body>
+
+<!-- Наследование свойств -->
+<div class="inherit">
+ <ul>
+  <li>Пункт <i>курсив</i></li>
+  <li>Пункт</li>
+ </ul>
+</div>
+
+<!-- Группировка селекторов и общие свойства -->
+<div class="titles">
+ <h1>Заголовок h1</h1>
+ <h2>Заголовок h2</h2>
+</div>
+
+<!-- Селектор потомков -->
+<div class="article">
+ <p>Абзац с <i>курсивом</i></p>
+ <ul>
+  <li>Пункт с <i>курсивом</i></li>
+ </ul>
+</div>
+
+<!-- Дочерний селектор > -->
+<ul class="menu">
+ <li>Главная</li>
+ <li>
+  Каталог
+  <ol>
+   <li>Вложенный пункт</li>
+  </ol>
+ </li>
+</ul>
+
+<!-- Селектор класса, теги span и div -->
+<div class="note">Блок div с классом</div>
+<p>Текст со <span class="accent">span</span> внутри.</p>
+
+<!-- Тег с заданным классом -->
+<p class="warning">Абзац с классом warning</p>
+<h3 class="warning">Заголовок с тем же классом</h3>
+
+<!-- Элемент с несколькими классами -->
+<p class="big">Только big</p>
+<p class="bold">Только bold</p>
+<p class="big bold">big и bold</p>
+
+<!-- Селектор по id -->
+<h1 id="header">Шапка сайта</h1>
+
+<!-- Приоритет селекторов -->
+<div class="priority">
+ <p>Тег — красный</p>
+ <p class="blue">Класс — синий</p>
+ <p class="blue" id="green">id — зелёный</p>
+</div>
+
+<!-- Соседний и родственный селекторы + и ~ -->
+<div class="card">
+ <h3>Заголовок</h3>
+ <p>Сразу после h3</p>
+ <p>Не сразу после h3</p>
+ <span>span после h3</span>
+</div>
+
+<!-- Универсальный селектор -->
+<div class="all">
+ <p>Абзац</p>
+ <h3>Заголовок</h3>
+</div>
+
+<!-- Селекторы атрибутов -->
+<form class="form">
+ <input type="text" placeholder="Логин">
+ <input type="password" placeholder="Пароль">
+</form>
+
+<!-- Состояния ссылок -->
+<p class="links">
+ <a href="#">Ссылка 1</a>
+ <a href="https://code.mu">Ссылка 2</a>
+</p>
+
+<!-- Ссылка с классом -->
+<p><a class="button" href="#">Кнопка</a> и <a href="#">обычная</a></p>
+
+<!-- :first-child, :last-child, :nth-child -->
+<ul class="list">
+ <li>1</li>
+ <li>2</li>
+ <li>3</li>
+ <li>4</li>
+</ul>
+
+<!-- :only-child и :empty -->
+<div class="only">
+ <p>Единственный абзац</p>
+</div>
+<table class="cells" border="1">
+ <tr>
+  <td>1</td>
+  <td></td>
+  <td>3</td>
+ </tr>
+</table>
+
+<!-- :first-of-type и :nth-of-type -->
+<div class="types">
+ <h3>Заголовок</h3>
+ <p>Первый p</p>
+ <p>Второй p</p>
+ <p>Третий p</p>
+</div>
+
+<!-- Отрицание :not -->
+<ul class="items">
+ <li>Обычный</li>
+ <li class="active">Активный</li>
+ <li>Обычный</li>
+</ul>
+
+ </body>
+</html>

@@ -1,0 +1,137 @@
+/* Фоновый цвет */
+.bg {
+ width: 300px;
+ height: 100px;
+ color: white;
+ background-color: #4dee99;
+ text-align: center;
+ font-size: 30px;
+}
+
+/* Граница: толщина, стиль и цвет */
+.border {
+ width: 300px;
+ height: 50px;
+ border-width: 3px;
+ border-style: solid;
+ border-color: red;
+}
+
+/* Стили границ через свойство-сокращение border */
+.box {
+ width: 300px;
+ height: 50px;
+ margin-bottom: 10px;
+}
+.solid { border: 3px solid blue; }
+.dotted { border: 3px dotted red; }
+.dashed { border: 3px dashed orange; }
+.ridge { border: 5px ridge gray; }
+.double { border: 6px double green; }
+
+/* Границы для разных сторон */
+.sides {
+ width: 300px;
+ height: 50px;
+ border-top: 3px solid blue;
+ border-bottom: 3px solid red;
+ border-left: 3px solid orange;
+ border-right: 3px dotted green;
+}
+
+/* Скругление углов */
+.round {
+ width: 100px;
+ height: 100px;
+ margin-bottom: 10px;
+ border: 1px solid green;
+}
+.r1 { border-radius: 20px; }
+.r2 { border-radius: 10px 40px; }
+.r3 { border-radius: 10px 40px 20px; }
+.r4 { border-radius: 10px 30px 50px 70px; }
+.percent { border-radius: 10%; }
+
+/* Скругление фона и круг */
+.bg-round {
+ width: 100px;
+ height: 100px;
+ background-color: #7e89eb;
+ border-radius: 20px;
+}
+.circle {
+ width: 100px;
+ height: 100px;
+ border: 1px solid green;
+ border-radius: 50%;
+}
+
+/* Картинка для фона и её повторение */
+.dog {
+ width: 400px;
+ height: 200px;
+ margin-bottom: 10px;
+ border: 1px solid black;
+ background-image: url("img/dog.jpg");
+ background-size: 100px 70px;
+}
+.repeat-x { background-repeat: repeat-x; }
+.repeat-y { background-repeat: repeat-y; }
+
+/* Положение и размер фона */
+.center {
+ background-repeat: no-repeat;
+ background-position: center center;
+}
+.cover {
+ background-repeat: no-repeat;
+ background-size: cover;
+}
+
+/* Фон прокручивается вместе с текстом */
+.scroll {
+ height: 100px;
+ overflow: auto;
+ background-attachment: local;
+}
+
+/* Фон только внутри содержимого */
+.clip {
+ width: 300px;
+ height: 100px;
+ padding: 20px;
+ border: 10px dashed black;
+ background-color: #4dee99;
+ background-clip: content-box;
+}
+.origin {
+ width: 300px;
+ height: 100px;
+ padding: 20px;
+ border: 10px dashed black;
+ background-image: url("img/dog.jpg");
+ background-repeat: no-repeat;
+ background-size: 100px 70px;
+ background-origin: content-box;
+}
+
+/* Свойство-сокращение background */
+.short {
+ width: 400px;
+ height: 200px;
+ background: #7e89eb url("img/dog.jpg") no-repeat right bottom / 100px;
+}
+
+/* Маркеры списков ul */
+.square { list-style-type: square; }
+.circle-marker { list-style-type: circle; }
+.disc { list-style-type: disc; }
+.none { list-style-type: none; }
+
+/* Маркеры списков ol */
+.roman { list-style-type: lower-roman; }
+.upper-roman { list-style-type: upper-roman; }
+.alpha { list-style-type: lower-alpha; }
+.upper-alpha { list-style-type: upper-alpha; }
+.greek { list-style-type: lower-greek; }
+.zero { list-style-type: decimal-leading-zero; }

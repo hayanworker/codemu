@@ -1,0 +1,90 @@
+/* Как работать с CSS: селектор { свойство: значение; } */
+.basics p {
+ color: red;
+}
+
+/* Цвет ключевыми словами */
+.keywords h1 { color: green; }
+.keywords h2 { color: blue; }
+.keywords p { color: orange; }
+
+/* Любые цвета через rgb и # */
+.rgb { color: rgb(255, 136, 0); }
+.hex { color: #9900cc; }
+
+/* Ширина и высота */
+.size td {
+ width: 200px;
+ height: 50px;
+}
+
+/* Выравнивание текста */
+.right { text-align: right; }
+.center { text-align: center; }
+.left { text-align: left; }
+.justify {
+ width: 300px;
+ text-align: justify;
+}
+
+/* Жирность и курсив */
+.bold { font-weight: bold; }
+.normal { font-weight: normal; }
+.italic { font-style: italic; }
+
+/* Размер и семейство шрифта */
+.big { font-size: 30px; }
+.arial { font-family: Arial; }
+.comic { font-family: "Comic Sans MS"; }
+
+/* Межстрочный интервал */
+.line-px {
+ width: 300px;
+ font-size: 20px;
+ line-height: 40px;
+}
+.line-number {
+ width: 300px;
+ font-size: 20px;
+ line-height: 1.5;
+}
+
+/* Свойство-сокращение font: курсив жирность размер/интервал семейство */
+.short {
+ font: italic bold 20px/30px Arial;
+}
+
+/* Красная строка */
+.indent {
+ width: 300px;
+ text-indent: 40px;
+}
+
+/* Эффекты текста */
+.underline { text-decoration: underline; }
+.overline { text-decoration: overline; }
+.line-through { text-decoration: line-through; }
+.no-line { text-decoration: none; }
+
+/* Практикум */
+.practice h1 {
+ width: 500px;
+ text-align: center;
+ color: blue;
+ font-size: 40px;
+}
+.practice h2 {
+ width: 500px;
+ text-align: center;
+ color: green;
+ font-weight: normal;
+}
+.practice p {
+ width: 500px;
+ text-align: justify;
+ font: 16px/25px Arial;
+ text-indent: 40px;
+}
+.practice i {
+ color: green;
+}

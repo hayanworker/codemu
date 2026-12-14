@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+ <head>
+  <meta charset="utf-8">
+  <title>Позиционирование</title>
+  <!-- Подключение файла со стилями -->
+  <link rel="stylesheet" href="Лаб6 - Позиционирование.css">
+ </head>
+ <body>
+
+<!-- Относительное: сдвиг от своего обычного места -->
+<div class="parent">
+ <div class="box relative"></div>
+</div>
+
+<!-- Абсолютное: координаты от края родителя -->
+<div class="parent">
+ <div class="box abs-top"></div>
+ <div class="box abs-bottom"></div>
+</div>
+
+<!-- Абсолютное без координат: остаётся на своём месте -->
+<div class="parent">
+ <p>Текст над блоком</p>
+ <div class="box abs-empty"></div>
+ <p>Этот текст оказался под блоком</p>
+</div>
+
+<!-- Абсолютное внутри абсолютного -->
+<div class="parent">
+ <div class="outer">
+  <div class="box inner"></div>
+ </div>
+</div>
+
+<!-- Центрирование через absolute -->
+<div class="parent">
+ <div class="box center"></div>
+</div>
+
+<!-- Отрицательные значения: блок выходит за родителя -->
+<div class="parent">
+ <div class="box negative"></div>
+</div>
+
+<!-- Фиксированное: не двигается при прокрутке -->
+<div class="fixed">Я всегда в углу</div>
+
+<!-- Наложение по оси Z: кто выше z-index, тот сверху -->
+<div class="parent layers">
+ <div class="box layer1"></div>
+ <div class="box layer2"></div>
+ <div class="box layer3"></div>
+</div>
+
+ </body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+ <head>
+  <meta charset="utf-8">
+  <title>Флексы</title>
+  <!-- Подключение файла со стилями -->
+  <link rel="stylesheet" href="Лаб8 - Флексы.css">
+ </head>
+ <body>
+
+<!-- Направление главной оси: row, row-reverse, column, column-reverse -->
+<div class="flex row">
+ <div class="item">1</div>
+ <div class="item">2</div>
+ <div class="item">3</div>
+</div>
+<div class="flex row-reverse">
+ <div class="item">1</div>
+ <div class="item">2</div>
+ <div class="item">3</div>
+</div>
+<div class="flex column">
+ <div class="item">1</div>
+ <div class="item">2</div>
+ <div class="item">3</div>
+</div>
+<div class="flex column-reverse">
+ <div class="item">1</div>
+ <div class="item">2</div>
+ <div class="item">3</div>
+</div>
+
+<!-- Главная и поперечная оси -->
+<p>
+ Главная ось задаётся flex-direction. Поперечная ось всегда
+ перпендикулярна главной: для row она идёт сверху вниз,
+ для column - слева направо.
+</p>
+
+<!-- Выравнивание по главной оси -->
+<div class="flex end">
+ <div class="item">1</div>
+ <div class="item">2</div>
+ <div class="item">3</div>
+</div>
+<div class="flex between">
+ <div class="item">1</div>
+ <div class="item">2</div>
+ <div class="item">3</div>
+</div>
+
+<!-- Выравнивание по поперечной оси -->
+<div class="flex bottom">
+ <div class="item">1</div>
+ <div class="item">2</div>
+ <div class="item">3</div>
+</div>
+
+<!-- Центрирование блоков разной высоты -->
+<div class="flex center">
+ <div class="item">1</div>
+ <div class="item">2<br>2<br>2</div>
+ <div class="item">3</div>
+</div>
+
+<!-- Растягивание элементов по поперечной оси -->
+<div class="flex stretch">
+ <div class="item">1</div>
+ <div class="item">2</div>
+ <div class="item">3</div>
+</div>
+
+<!-- Практика: равные отступы и прижатие к низу -->
+<div class="flex practice">
+ <div class="item">1</div>
+ <div class="item">2</div>
+ <div class="item">3</div>
+</div>
+
+<!-- Выравнивание отдельного элемента -->
+<div class="flex center">
+ <div class="item">1</div>
+ <div class="item self">2</div>
+ <div class="item">3</div>
+</div>
+
+<!-- Порядок флекс-элементов -->
+<div class="flex">
+ <div class="item">1</div>
+ <div class="item last">2</div>
+ <div class="item first">3</div>
+</div>
+
+ </body>
+</html>

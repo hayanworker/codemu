@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+ <head>
+  <meta charset="utf-8">
+  <title>Флоаты</title>
+  <!-- Подключение файла со стилями -->
+  <link rel="stylesheet" href="Лаб7 - Флоаты.css">
+ </head>
+ <body>
+
+<!-- Картинки слева и справа, текст их обтекает -->
+<div class="wrap">
+ <img src="img/dog.jpg" alt="" class="left">
+ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean a dapibus
+ magna, ac interdum nisl. Suspendisse eget fringilla nibh, eu commodo arcu.
+ Donec lacinia tempor velit sed tincidunt. Aliquam porttitor nulla purus.
+ <img src="img/dog.jpg" alt="" class="right">
+ Suspendisse tristique dolor risus, nec laoreet dui aliquet maximus.
+ Maecenas tempus congue arcu, sit amet auctor dui efficitur in. Proin ac
+ auctor nisi. Phasellus luctus eu neque sollicitudin rutrum. Curabitur
+ ipsum justo, sodales in lectus non, molestie ullamcorper elit.
+</div>
+
+<!-- margin и padding абзаца не отодвигают текст от флоата -->
+<div class="spacing">
+ <img src="img/dog.jpg" alt="" class="left">
+ <p>
+  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean a
+  dapibus magna, ac interdum nisl. Suspendisse eget fringilla nibh.
+ </p>
+</div>
+
+<!-- Родитель схлопывается: флоат не растягивает его высоту -->
+<div class="parent">
+ <img src="img/dog.jpg" alt="" class="left">
+ text
+</div>
+
+<!-- Отмена обтекания: следующий блок встаёт ниже флоата -->
+<div class="parent clear">
+ text
+</div>
+
+<!-- Клиарфикс: пустой див с clear внутри растягивает родителя -->
+<div class="parent">
+ <img src="img/dog.jpg" alt="" class="left">
+ text
+ <div class="clear"></div>
+</div>
+
+<!-- Блоки флоатом в ряд -->
+<div class="parent">
+ <div class="box">1</div>
+ <div class="box">2</div>
+ <div class="box">3</div>
+ <div class="clear"></div>
+</div>
+
+ </body>
+</html>

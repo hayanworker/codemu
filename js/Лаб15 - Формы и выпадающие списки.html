@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+ <head>
+  <meta charset="utf-8">
+  <title>Лабораторная 15 - Формы и выпадающие списки</title>
+ </head>
+ <body>
+  <h1>Лабораторная 15 - Формы и выпадающие списки</h1>
+  <p>Результаты выводятся в консоль браузера (F12) и на страницу.</p>
+
+  <!-- Текстареа -->
+  <textarea id="area">text</textarea>
+  <p id="areaOut"></p>
+
+  <!-- Блокировка элементов -->
+  <input id="lock" value="поле" disabled>
+  <button id="lockOff">Разблокировать</button>
+  <button id="lockToggle">Сменить состояние</button>
+
+  <!-- Чекбокс -->
+  <p>
+   <input type="checkbox" id="check" checked>
+   <button id="checkOn">Отметить</button>
+   <button id="checkOff">Снять</button>
+   <button id="checkSay">Сказать</button>
+   <span id="checkOut"></span>
+  </p>
+
+  <!-- Радиокнопки -->
+  <p>
+   <input type="radio" name="num" value="1">
+   <input type="radio" name="num" value="2" checked>
+   <input type="radio" name="num" value="3">
+   <button id="radioBtn">Какая выбрана?</button>
+   <span id="radioOut"></span>
+  </p>
+
+  <!-- События change и input -->
+  <p>
+   <input id="changeInp" value="text">
+   <input id="inputInp" placeholder="вводите текст">
+   <span id="inputOut"></span>
+  </p>
+
+  <!-- Методы focus и blur -->
+  <p>
+   <input id="first" size="3" placeholder="2 симв.">
+   <input id="second" size="3" placeholder="2 симв.">
+   <button id="focusBtn">Фокус на первое поле</button>
+  </p>
+
+  <!-- Выпадающий список -->
+  <p>
+   <select id="select">
+    <option value="one">один</option>
+    <option value="two" selected>два</option>
+    <option value="three">три</option>
+   </select>
+   <button id="selBtn">Выбрать первый</button>
+   <button id="selLast">Выбрать последний</button>
+   <button id="selMark">Добавить !</button>
+   <span id="selOut"></span>
+  </p>
+
+  <!-- Подключение файла со скриптом -->
+  <script src="Лаб15 - Формы и выпадающие списки.js"></script>
+ </body>
+</html>

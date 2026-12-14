@@ -1,0 +1,89 @@
+/* Внешний отступ margin: 1, 2, 3 и 4 значения */
+.box {
+ width: 200px;
+ border: 1px solid red;
+}
+.m1 { margin: 20px; }
+.m2 { margin: 10px 40px; }
+.m3 { margin: 10px 40px 30px; }
+.m4 { margin: 10px 20px 30px 40px; }
+.m-top { margin-top: 30px; }
+
+/* Внутренний отступ padding */
+.p1 { padding: 20px; }
+.p4 { padding: 10px 20px 30px 40px; }
+.p-left { padding-left: 50px; }
+
+/* Расширение элемента за счёт padding и border */
+.grow {
+ width: 200px;
+ padding: 20px;
+ border: 10px solid green;
+}
+
+/* Отмена расширения через box-sizing */
+.no-grow {
+ width: 200px;
+ padding: 20px;
+ border: 10px solid green;
+ box-sizing: border-box;
+}
+
+/* Блочные, строчные и строчно-блочные элементы */
+.block, .inline, .inline-block {
+ width: 100px;
+ height: 50px;
+ border: 1px solid blue;
+}
+.inline { display: inline; }
+.inline-block { display: inline-block; }
+
+/* Свойство display меняет тип элемента */
+.as-block { display: block; border: 1px solid blue; }
+.hidden { display: none; }
+
+/* Выравнивание блока через margin auto */
+.center-block {
+ width: 200px;
+ margin: 0 auto;
+ border: 1px solid red;
+}
+.right-block {
+ width: 200px;
+ margin-left: auto;
+ border: 1px solid red;
+}
+
+/* Выравнивание строчных элементов через text-align */
+.parent {
+ padding: 10px;
+ border: 1px solid red;
+}
+.center { text-align: center; }
+.right { text-align: right; }
+.child {
+ display: inline-block;
+ width: 100px;
+ padding: 10px;
+ border: 1px solid green;
+}
+
+/* Флекс: элементы встают в ряд */
+.flex {
+ display: flex;
+ width: 500px;
+ padding: 10px;
+ border: 1px solid red;
+}
+.item {
+ width: 80px;
+ margin: 5px;
+ padding: 10px;
+ border: 1px solid green;
+}
+
+/* Выравнивание флекс элементов: justify-content */
+.jc-center { justify-content: center; }
+.jc-end { justify-content: flex-end; }
+.jc-between { justify-content: space-between; }
+.jc-around { justify-content: space-around; }

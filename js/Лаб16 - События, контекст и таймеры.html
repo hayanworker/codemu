@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+ <head>
+  <meta charset="utf-8">
+  <title>Лабораторная 16 - События, контекст и таймеры</title>
+ </head>
+ <body>
+  <h1>Лабораторная 16 - События, контекст и таймеры</h1>
+  <p>Нажимайте на элементы, результаты выводятся в консоль (F12).</p>
+
+  <!-- Объект Event: кнопка и область для координат мыши -->
+  <button id="btn">Кнопка</button>
+  <div id="area" style="width: 200px; height: 60px; background: #ddd;">
+   Область мыши
+  </div>
+
+  <!-- Клавиши и модификаторы -->
+  <input id="inp" placeholder="Нажмите клавишу">
+
+  <!-- Отмена действия по умолчанию -->
+  <a id="link" href="https://code.mu">Ссылка</a>
+
+  <!-- Всплытие, погружение и прекращение всплытия -->
+  <div id="outer" style="padding: 10px; background: #fd8;">
+   outer
+   <div id="inner" style="padding: 10px; background: #8df;">
+    inner
+    <button id="stop">Остановить всплытие</button>
+   </div>
+  </div>
+
+  <!-- Делегирование событий -->
+  <ul id="list">
+   <li>item 1</li>
+   <li>item 2</li>
+  </ul>
+  <button id="add">Добавить li</button>
+
+  <!-- Контекст -->
+  <button id="ctx" data-name="кнопка">Контекст</button>
+
+  <!-- Таймеры -->
+  <p>Счетчик: <span id="count">0</span></p>
+  <button id="start">Старт</button>
+  <button id="end">Стоп</button>
+  <button id="delay">Задержка</button>
+  <p id="text">Текст для таймера</p>
+
+  <!-- Подключение файла со скриптом -->
+  <script src="Лаб16 - События, контекст и таймеры.js"></script>
+ </body>
+</html>

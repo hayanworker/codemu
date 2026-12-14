@@ -1,0 +1,810 @@
+/* Создание меню */
+.lesson-1 .task-1 #menu {
+ display: flex;
+ margin-bottom: 20px;
+}
+.lesson-1 .task-1 #menu a {
+ box-sizing: border-box;
+ margin-right: 10px;
+ padding: 10px 25px;
+ font: 16px Arial;
+ text-decoration: none;
+ color: white;
+ border: 1px solid #16A177;
+ background-color: #16A177;
+}
+.lesson-1 .task-1 #menu a:hover, .lesson-1 .task-1 #menu a.active {
+ color: #16A177;
+ background-color: white;
+}
+.lesson-1 .task-2 #menu {
+ display: flex;
+ flex-direction: column;
+ width: 300px;
+ margin-bottom: 20px;
+}
+.lesson-1 .task-2 #menu a {
+ margin-bottom: 10px;
+ padding: 15px 25px;
+ font: 16px Arial;
+ text-decoration: none;
+ color: white;
+ border: 1px solid #16A177;
+ background-color: #16A177;
+}
+.lesson-1 .task-2 #menu a:hover, .lesson-1 .task-2 #menu a.active {
+ color: #16A177;
+ background-color: white;
+}
+.lesson-1 .task-3 #menu {
+ display: flex;
+ background-color: #16A177;
+}
+.lesson-1 .task-3 #menu a {
+ padding: 15px 40px;
+ font: 16px Arial;
+ text-decoration: none;
+ color: white;
+}
+.lesson-1 .task-3 #menu a:hover, .lesson-1 .task-3 #menu a.active {
+ background-color: #16785C;
+}
+
+/* Простые одноколоночные макеты сайтов */
+.lesson-2 .task-1 #wrapper {
+ width: 700px;
+ margin: 50px auto;
+ text-align: justify;
+ border: 1px solid black;
+}
+.lesson-2 .task-1 #content h1 {
+ text-align: center;
+ margin-bottom: 10px;
+}
+.lesson-2 .task-1 #content p {
+ padding: 0 10px;
+ margin-bottom: 5px;
+ font: 17px/20px "Times New Roman";
+}
+.lesson-2 .task-1 #content a {
+ color: blue;
+ text-decoration: none;
+ font-weight: bold;
+}
+.lesson-2 .task-1 #content a:hover {
+ color: green;
+ text-decoration: underline;
+}
+.lesson-2 .task-1 #menu {
+ display: flex;
+ margin-bottom: 20px;
+ background-color: #484848;
+}
+.lesson-2 .task-1 #menu a {
+ padding: 10px 25px;
+ text-decoration: none;
+ color: #fff;
+ font: bold 14px Arial;
+}
+.lesson-2 .task-1 #menu a:hover, .lesson-2 .task-1 #menu a.active {
+ color: #484848;
+ background-color: #fff;
+}
+.lesson-2 .task-2 #wrapper {
+ width: 900px;
+ margin: 0 auto 50px;
+}
+.lesson-2 .task-2 #container {
+ margin-bottom: 20px;
+ border-left: 1px ridge #FC9D00;
+ border-right: 1px ridge #FC9D00;
+ border-bottom: 1px ridge #FC9D00;
+}
+.lesson-2 .task-2 #menu {
+ display: flex;
+ background-color: #FC9D00;
+ margin-bottom: 20px;
+}
+.lesson-2 .task-2 #menu a {
+ padding: 15px 25px;
+ text-decoration: none;
+ color: #fff;
+ font: bold 15px Arial;
+}
+.lesson-2 .task-2 #menu a:hover, .lesson-2 .task-2 #menu a.active {
+ color: #FC9D00;
+ background-color: #fff;
+}
+.lesson-2 .task-2 #content h1, .lesson-2 .task-2 #content h2 {
+ text-align: center;
+ margin-bottom: 10px;
+ color: #9B6100;
+}
+.lesson-2 .task-2 #content h1 {
+ font: 30px "Times New Roman";
+}
+.lesson-2 .task-2 #content h2 {
+ font: 25px "Times New Roman";
+}
+.lesson-2 .task-2 #content p {
+ margin-bottom: 5px;
+ padding: 0 10px;
+ font: 17px/33px "Times New Roman";
+ text-align: justify;
+ text-indent: 50px;
+ color: #CC8000;
+}
+.lesson-2 .task-2 #content a {
+ color: #CC8000;
+ text-decoration: underline;
+ font-weight: bold;
+}
+.lesson-2 .task-2 #content a:hover {
+ color: black;
+ text-decoration: none;
+}
+.lesson-2 .task-2 #footer {
+ display: flex;
+ justify-content: center;
+ font: 13px Arial;
+}
+.lesson-2 .task-2 #footer a {
+ margin: 0 10px;
+ text-decoration: none;
+ color: #9B6100;
+ font: bold 13px Arial;
+}
+.lesson-2 .task-2 #footer a:hover, .lesson-2 .task-2 #footer a.active {
+ text-decoration: underline;
+ color: black;
+}
+.lesson-2 .task-3 #wrapper {
+ width: 700px;
+ margin: 0 auto;
+}
+.lesson-2 .task-3 #wrapper h1 {
+ font: 30px "Times New Roman";
+ text-align: center;
+}
+.lesson-2 .task-3 #wrapper a {
+ color: blue;
+ text-decoration: none;
+}
+.lesson-2 .task-3 #wrapper a:hover {
+ text-decoration: underline;
+}
+.lesson-2 .task-3 #wrapper div {
+ margin-bottom: 20px;
+ border: 1px solid #707070;
+ padding: 20px;
+}
+.lesson-2 .task-3 #wrapper p {
+ margin: 10px 0;
+ text-align: justify;
+}
+.lesson-2 .task-3 #wrapper p.more {
+ text-align: right;
+ padding-right: 20px;
+}
+
+/* Схема макетов с несколькими врапперами */
+.lesson-3 * {
+ box-sizing: border-box;
+}
+.lesson-3 p, .lesson-3 h1, .lesson-3 h2, .lesson-3 ul, .lesson-3 ol {
+ margin: 0;
+ padding: 0;
+}
+.lesson-3 {
+ margin: 30px 0;
+ font-family: Arial;
+}
+.lesson-3 .wrapper {
+ margin-bottom: 30px;
+}
+.lesson-3 .center {
+ width: 840px;
+ padding: 10px;
+ margin: 0 auto;
+}
+.lesson-3 .wrapper h2 {
+ margin-bottom: 10px;
+ text-align: center;
+ font-size: 27px;
+}
+.lesson-3 .wrapper p, .lesson-3 .wrapper li {
+ margin-bottom: 10px;
+ text-align: justify;
+ font-size: 16px;
+}
+.lesson-3 .wrapper li {
+ list-style-position: inside;
+}
+.lesson-3 #header {
+ background: #008040;
+ color: white;
+}
+.lesson-3 #header h1 {
+ font-size: 35px;
+ margin-bottom: 7px;
+ text-align: center;
+}
+.lesson-3 #header p {
+ font-size: 21px;
+ margin-bottom: 5px;
+ text-align: center;
+}
+.lesson-3 #services {
+ background-color: white;
+}
+.lesson-3 #contacts {
+ background-color: #C60304;
+ color: white;
+}
+.lesson-3 #contacts p {
+ text-align: center;
+}
+.lesson-3 #company {
+ background-color: white;
+}
+.lesson-3 #footer {
+ padding-top: 100px;
+ background: #FF8040;
+ color: white;
+ text-align: center;
+ font-size: 13px;
+}
+
+/* Структурные блоки сайта */
+.lesson-4 * {
+ box-sizing: border-box;
+}
+.lesson-4 #wrapper {
+ width: 800px;
+ margin: 30px auto;
+ border: 1px solid black;
+}
+.lesson-4 #header, .lesson-4 #footer {
+ height: 100px;
+ padding: 20px;
+ border: 1px solid black;
+}
+.lesson-4 #container {
+ display: flex;
+}
+.lesson-4 #left, .lesson-4 #right {
+ width: 150px;
+ padding: 20px;
+ border: 1px solid black;
+}
+.lesson-4 #content {
+ width: 500px;
+ height: 300px;
+ padding: 20px;
+ border: 1px solid black;
+}
+
+/* Схема двухколоночного макета */
+.lesson-5 * {
+ box-sizing: border-box;
+}
+.lesson-5 #wrapper {
+ width: 1200px;
+ margin: 30px auto;
+ border: 1px solid black;
+}
+.lesson-5 #header {
+ height: 250px;
+ padding: 20px;
+ border: 1px solid black;
+}
+.lesson-5 #container {
+ display: flex;
+}
+.lesson-5 #content {
+ width: 860px;
+ height: 900px;
+ padding: 20px;
+ border: 1px solid black;
+}
+.lesson-5 .task-1 #sidebar {
+ width: 300px;
+ margin-right: 40px;
+ padding: 20px;
+ border: 1px solid black;
+}
+.lesson-5 .task-2 #sidebar {
+ width: 300px;
+ margin-left: 40px;
+ padding: 20px;
+ border: 1px solid black;
+}
+.lesson-5 #footer {
+ height: 100px;
+ padding: 20px;
+ border: 1px solid black;
+}
+
+/* Схема трехколоночного макета сайта */
+.lesson-6 * {
+ box-sizing: border-box;
+}
+.lesson-6 #wrapper {
+ margin: 30px auto;
+ border: 1px solid black;
+}
+.lesson-6 #header {
+ height: 250px;
+ padding: 20px;
+ border: 1px solid black;
+}
+.lesson-6 #container {
+ display: flex;
+}
+.lesson-6 #content {
+ height: 700px;
+ padding: 20px;
+ border: 1px solid black;
+}
+.lesson-6 #left, .lesson-6 #right {
+ padding: 20px;
+ border: 1px solid black;
+}
+.lesson-6 #footer {
+ height: 100px;
+ padding: 20px;
+ border: 1px solid black;
+}
+.lesson-6 .task-1 #wrapper {
+ width: 1200px;
+}
+.lesson-6 .task-1 #content {
+ width: 640px;
+}
+.lesson-6 .task-1 #left {
+ width: 300px;
+ margin-right: 30px;
+}
+.lesson-6 .task-1 #right {
+ width: 300px;
+ margin-left: 30px;
+}
+.lesson-6 .task-2 #wrapper {
+ width: 1000px;
+}
+.lesson-6 .task-2 #content {
+ width: 520px;
+}
+.lesson-6 .task-2 #left {
+ width: 250px;
+ margin-right: 15px;
+}
+.lesson-6 .task-2 #right {
+ width: 200px;
+ margin-left: 15px;
+}
+.lesson-6 .task-3 #wrapper {
+ width: 1000px;
+}
+.lesson-6 .task-3 #content {
+ width: 560px;
+}
+.lesson-6 .task-3 #left {
+ width: 200px;
+ margin-left: 20px;
+}
+.lesson-6 .task-3 #right {
+ width: 200px;
+ margin-left: 20px;
+}
+
+/* Основные теги макета */
+.lesson-8 * {
+ box-sizing: border-box;
+}
+.lesson-8 #wrapper {
+ width: 800px;
+ margin: 30px auto;
+ border: 1px solid black;
+}
+.lesson-8 header, .lesson-8 footer {
+ padding: 20px;
+ border: 1px solid black;
+}
+.lesson-8 nav {
+ display: flex;
+}
+.lesson-8 nav a {
+ margin-right: 10px;
+ padding: 10px;
+ border: 1px solid blue;
+}
+.lesson-8 #container {
+ display: flex;
+}
+.lesson-8 aside {
+ width: 200px;
+ margin-right: 20px;
+ padding: 20px;
+ border: 1px solid black;
+}
+.lesson-8 main {
+ width: 580px;
+ height: 300px;
+ padding: 20px;
+ border: 1px solid black;
+}
+
+/* Тег для секций */
+.lesson-9 * {
+ box-sizing: border-box;
+}
+.lesson-9 .task-1 main {
+ width: 800px;
+ margin: 30px auto;
+ padding: 20px;
+ border: 1px solid black;
+}
+.lesson-9 .task-1 section {
+ margin-bottom: 20px;
+ padding: 10px;
+ border: 1px solid green;
+}
+.lesson-9 .task-2 #wrapper {
+ width: 1000px;
+ margin: 30px auto;
+ border: 1px solid black;
+}
+.lesson-9 .task-2 header {
+ display: flex;
+ align-items: center;
+ padding: 20px;
+ border: 1px solid black;
+}
+.lesson-9 .task-2 #logo {
+ margin-right: 40px;
+ padding: 10px;
+ border: 1px solid black;
+}
+.lesson-9 .task-2 nav {
+ display: flex;
+}
+.lesson-9 .task-2 nav a {
+ margin-right: 10px;
+ padding: 10px;
+ border: 1px solid blue;
+}
+.lesson-9 .task-2 #container {
+ display: flex;
+}
+.lesson-9 .task-2 #left {
+ width: 200px;
+ margin-right: 20px;
+ padding: 20px;
+ border: 1px solid black;
+}
+.lesson-9 .task-2 main {
+ width: 560px;
+ padding: 20px;
+ border: 1px solid black;
+}
+.lesson-9 .task-2 #right {
+ width: 200px;
+ margin-left: 20px;
+ padding: 20px;
+ border: 1px solid black;
+}
+.lesson-9 .task-2 section {
+ margin-bottom: 20px;
+ padding: 10px;
+ border: 1px solid green;
+}
+.lesson-9 .task-2 footer {
+ padding: 20px;
+ border: 1px solid black;
+}
+
+/* Практика на макетах */
+.lesson-10 .task-1 * {
+ box-sizing: border-box;
+}
+.lesson-10 .task-1 .wrapper {
+ width: 1100px;
+ margin: 30px auto;
+ border: 1px solid black;
+}
+.lesson-10 .task-1 header {
+ border: 1px solid black;
+}
+.lesson-10 .task-1 .container {
+ display: flex;
+}
+.lesson-10 .task-1 main {
+ width: 660px;
+ padding: 20px;
+ border: 1px solid black;
+}
+.lesson-10 .task-1 .left {
+ width: 200px;
+ margin-right: 20px;
+ padding: 20px;
+ border: 1px solid black;
+}
+.lesson-10 .task-1 .right {
+ width: 200px;
+ margin-left: 20px;
+ padding: 20px;
+ border: 1px solid black;
+}
+.lesson-10 .task-1 footer {
+ padding: 30px 0;
+ border: 1px solid black;
+ text-align: center;
+}
+.lesson-10 .task-1 .block {
+ margin: 20px 0 50px 220px;
+}
+.lesson-10 .task-1 .sitename {
+ margin-bottom: 10px;
+ font: 20px Arial;
+}
+.lesson-10 .task-1 nav {
+ display: flex;
+ width: 600px;
+ border: 1px solid black;
+}
+.lesson-10 .task-1 nav a {
+ padding: 10px;
+ color: blue;
+ text-decoration: none;
+ font: 15px Arial;
+}
+.lesson-10 .task-1 nav a:hover, .lesson-10 .task-1 nav a.active {
+ color: red;
+ text-decoration: underline;
+}
+.lesson-10 .task-1 main h1 {
+ font: 20px "Times New Roman";
+}
+.lesson-10 .task-1 main p {
+ margin: 10px 0;
+ text-align: justify;
+ font: 15px Arial;
+}
+.lesson-10 .task-2 {
+ padding: 30px 0;
+ background-color: #EBEBEB;
+ font-family: sans-serif;
+}
+.lesson-10 .task-2 p, .lesson-10 .task-2 h1, .lesson-10 .task-2 h2, .lesson-10 .task-2 ul {
+ margin: 0;
+ padding: 0;
+}
+.lesson-10 .task-2 .wrapper {
+ display: flex;
+ width: 890px;
+ margin: 0 auto;
+}
+.lesson-10 .task-2 header {
+ background-color: #F8AA03;
+}
+.lesson-10 .task-2 #menu {
+ display: flex;
+ align-items: center;
+ min-height: 50px;
+ margin-left: 20px;
+}
+.lesson-10 .task-2 #menu a {
+ margin-right: 20px;
+ font-size: 18px;
+}
+.lesson-10 .task-2 #menu a:link, .lesson-10 .task-2 #menu a:visited {
+ color: #ffffff;
+ text-decoration: none;
+}
+.lesson-10 .task-2 #menu a:hover, .lesson-10 .task-2 #menu a.active {
+ text-decoration: underline;
+}
+.lesson-10 .task-2 main {
+ width: 530px;
+ padding: 20px 10px 20px 20px;
+ box-sizing: border-box;
+ text-align: justify;
+ background-color: #ffffff;
+}
+.lesson-10 .task-2 main h1 {
+ font-size: 21px;
+}
+.lesson-10 .task-2 main h2 {
+ margin-top: 20px;
+ font-size: 19px;
+}
+.lesson-10 .task-2 main p {
+ margin: 10px 0;
+}
+.lesson-10 .task-2 .picture {
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ width: 500px;
+ height: 350px;
+ margin: 10px 0;
+ color: #ffffff;
+ font-size: 30px;
+ background-color: #C98A02;
+}
+.lesson-10 .task-2 .price {
+ width: 500px;
+ margin-top: 10px;
+}
+.lesson-10 .task-2 .price td, .lesson-10 .task-2 .price th {
+ border: 1px solid #000000;
+ text-align: center;
+}
+.lesson-10 .task-2 .price th {
+ background-color: #EBEBEB;
+}
+.lesson-10 .task-2 aside {
+ width: 360px;
+ padding: 20px 20px 20px 10px;
+ box-sizing: border-box;
+ background-color: #ffffff;
+}
+.lesson-10 .task-2 aside section {
+ margin-bottom: 20px;
+}
+.lesson-10 .task-2 aside h2 {
+ margin-bottom: 10px;
+ font-size: 17px;
+}
+.lesson-10 .task-2 aside p, .lesson-10 .task-2 aside li {
+ margin-bottom: 10px;
+ font-size: 16px;
+ text-align: justify;
+}
+.lesson-10 .task-2 aside ul {
+ list-style-type: none;
+}
+.lesson-10 .task-2 footer {
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ min-height: 75px;
+ color: #ffffff;
+ background-color: #F8AA03;
+}
+.lesson-10 .task-3 {
+ padding: 30px 0;
+ background-color: #EBEBEB;
+ font-family: sans-serif;
+}
+.lesson-10 .task-3 p, .lesson-10 .task-3 h1, .lesson-10 .task-3 h2, .lesson-10 .task-3 ul {
+ margin: 0;
+ padding: 0;
+}
+.lesson-10 .task-3 .wrapper {
+ display: flex;
+ width: 1100px;
+ margin: 0 auto;
+ background-color: #ffffff;
+}
+.lesson-10 .task-3 header, .lesson-10 .task-3 footer {
+ background-color: #242424;
+}
+.lesson-10 .task-3 nav {
+ display: flex;
+ align-items: center;
+ width: 1100px;
+ min-height: 50px;
+ margin: 0 auto;
+}
+.lesson-10 .task-3 nav a {
+ display: block;
+ padding: 0 20px;
+ font-size: 19px;
+ line-height: 50px;
+}
+.lesson-10 .task-3 nav a:link, .lesson-10 .task-3 nav a:visited {
+ color: #ffffff;
+ text-decoration: none;
+}
+.lesson-10 .task-3 nav a:hover, .lesson-10 .task-3 nav a.active {
+ background-color: #585858;
+}
+.lesson-10 .task-3 aside {
+ display: flex;
+ flex-direction: column;
+ width: 300px;
+ padding: 20px 20px 0 20px;
+ box-sizing: border-box;
+}
+.lesson-10 .task-3 aside h2 {
+ margin-bottom: 10px;
+ font-size: 17px;
+}
+.lesson-10 .task-3 aside p, .lesson-10 .task-3 aside li {
+ margin: 0 0 10px 0;
+ font-size: 13px;
+ text-align: justify;
+}
+.lesson-10 .task-3 aside ul {
+ list-style-type: none;
+}
+.lesson-10 .task-3 aside .picture {
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ width: 260px;
+ height: 168px;
+ margin: 10px 0;
+ color: #ffffff;
+ font-size: 24px;
+ background-color: #C98A02;
+}
+.lesson-10 .task-3 main {
+ width: 500px;
+ min-height: 600px;
+ padding: 20px 0;
+ box-sizing: border-box;
+ text-align: justify;
+}
+.lesson-10 .task-3 main h1 {
+ font-size: 21px;
+}
+.lesson-10 .task-3 main h2 {
+ margin: 20px 0;
+ font-size: 19px;
+}
+.lesson-10 .task-3 main p {
+ margin: 10px 0;
+ font-size: 13px;
+}
+.lesson-10 .task-3 main .picture {
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ width: 500px;
+ height: 375px;
+ color: #ffffff;
+ font-size: 30px;
+ background-color: #C98A02;
+}
+.lesson-10 .task-3 footer {
+ display: flex;
+ flex-direction: column;
+ min-height: 281px;
+ font-size: 13px;
+ text-align: center;
+ color: #ffffff;
+}
+.lesson-10 .task-3 .footer-center {
+ display: flex;
+ justify-content: space-between;
+ width: 1100px;
+ margin: 0 auto;
+ padding-top: 30px;
+}
+.lesson-10 .task-3 .footer-wrp {
+ display: flex;
+ flex-direction: column;
+ width: 250px;
+ min-height: 200px;
+ color: #000000;
+ background-color: #EBEBEB;
+}
+.lesson-10 .task-3 .footer-wrp h2 {
+ margin: 15px 0 10px 0;
+}
+.lesson-10 .task-3 .footer-wrp hr {
+ width: 90%;
+}
+.lesson-10 .task-3 .footer-center p {
+ padding: 0 5px;
+ font-size: 12px;
+}
+.lesson-10 .task-3 .copyright {
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ min-height: 50px;
+}

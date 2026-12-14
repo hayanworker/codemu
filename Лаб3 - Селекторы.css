@@ -1,0 +1,84 @@
+/* Наследование свойств — li наследует цвет от ul */
+.inherit ul { color: blue; }
+.inherit i { color: red; }
+
+/* Группировка селекторов и общие свойства */
+.titles h1, .titles h2 {
+ text-align: center;
+ color: green;
+}
+.titles h2 { color: gray; }
+
+/* Селектор потомков — все i внутри .article */
+.article i { color: red; }
+
+/* Дочерний селектор > — только прямые потомки */
+.menu > li { color: blue; }
+
+/* Селектор класса, теги span и div */
+.note {
+ width: 300px;
+ color: white;
+ background: green;
+}
+.accent { color: red; }
+
+/* Тег с заданным классом */
+p.warning { color: orange; }
+
+/* Элемент с несколькими классами */
+.big { font-size: 25px; }
+.bold { font-weight: bold; }
+.big.bold { color: purple; }
+
+/* Селектор по id */
+#header {
+ text-align: center;
+ color: navy;
+}
+
+/* Приоритет селекторов: id > класс > тег */
+.priority p { color: red; }
+.priority .blue { color: blue; }
+.priority #green { color: green; }
+
+/* Соседний и родственный селекторы + и ~ */
+.card h3 + p { color: red; }
+.card h3 ~ span { color: blue; }
+
+/* Универсальный селектор * */
+.all * { font-style: italic; }
+
+/* Селекторы атрибутов */
+.form input[type="text"] { width: 200px; }
+.form input[type="password"] { background: yellow; }
+
+/* Состояния ссылок :link :visited :hover :active */
+.links a:link { color: blue; }
+.links a:visited { color: purple; }
+.links a:hover { color: red; }
+.links a:active { color: green; }
+
+/* Ссылка с классом */
+a.button {
+ color: white;
+ background: blue;
+ text-decoration: none;
+}
+a.button:hover { background: red; }
+
+/* :first-child, :last-child, :nth-child */
+.list li:first-child { color: red; }
+.list li:last-child { color: blue; }
+.list li:nth-child(2n) { font-weight: bold; }
+
+/* :only-child и :empty */
+.only p:only-child { color: green; }
+.cells td:empty { background: gray; }
+
+/* :first-of-type и :nth-of-type — по позиции среди тегов типа */
+.types p:first-of-type { color: red; }
+.types p:nth-of-type(3) { color: blue; }
+
+/* Отрицание :not */
+.items li:not(.active) { color: gray; }
